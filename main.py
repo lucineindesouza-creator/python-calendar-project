@@ -23,6 +23,7 @@ import calendar
 # (Somente para notebooks)
 # ------------------------------------------------------------
 # %reload_ext watermark
+
 # %watermark -a "Lucinei Neris"
 
 # ------------------------------------------------------------
