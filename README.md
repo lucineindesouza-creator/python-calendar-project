@@ -29,11 +29,14 @@ Demonstrar o uso de:
 # Estrutura do projeto
 
 ```
-calendar-project/
+python-calendar-project/
 │
 ├── main.py
 ├── README.md
+├── README.txt
 └── requirements.txt
+├── LICENSE
+├── .gitignore
 ```
 
 ---
@@ -43,13 +46,13 @@ calendar-project/
 Clone o repositório:
 
 ```bash
-git clone https://github.com/lucineindesouza-creator/calendar-project.git
+git clone https://github.com/lucineindesouza-creator/python-calendar-project.git
 ```
 
 Entre na pasta:
 
 ```bash
-cd calendar-project
+cd python-calendar-project
 ```
 
 Execute:
